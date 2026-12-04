@@ -11,20 +11,20 @@ Tablet menu and QR ordering for May restaurant, Ashgabat
 
 A tablet at every table, plus ordering from guests' own phones through a QR card. The tablets keep working with no internet, and menu changes reach them within seconds without interrupting a guest. English, Russian and Turkish menus; the staff admin is in Russian. Orders land in the admin and in the staff Telegram group.
 
-Node.js · plain JavaScript · Android app · Linux server
-[menu.may-restaurant.com](https://menu.may-restaurant.com)
+<sub>Node.js · plain JavaScript · Android app · Linux server</sub><br>
+[menu.may-restaurant.com ↗](https://menu.may-restaurant.com)
 
 <br>
 
 #### Goşa Çynar
 Website for a soft-drinks maker from Ashgabat
 
-<a href="https://gosacynar.com"><img src="assets/gosa-cynar.jpg" alt="Goşa Çynar website: the Zirk bottle on a red background" width="100%"></a>
+<a href="https://gosacynar.com"><img src="assets/gosa-cynar.jpg" alt="Goşa Çynar website: three bottles on a sunlit stone ledge" width="100%"></a>
 
-The brand's official site in Turkmen, Russian and English, with product pages and a 3D bottle rendered in Blender.
+The brand's official site in Turkmen, Russian and English, with product pages and bottle renders made in Blender.
 
-HTML · CSS · JavaScript · Blender
-[gosacynar.com](https://gosacynar.com)
+<sub>HTML · CSS · JavaScript · Blender</sub><br>
+[gosacynar.com ↗](https://gosacynar.com)
 
 <br>
 
